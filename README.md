@@ -1,4 +1,4 @@
-# SEC Form D Scraper: Startup Funding Leads Feed (EDGAR): examples
+# SEC Form D Scraper: Startup Funding Rounds: examples
 
 Daily feed of new SEC Form D private raises from official EDGAR data, filtered by state, industry, size and exemption. Incremental: pay only for new filings. Optional open-jobs enrichment for companies with a known website.
 
@@ -41,7 +41,7 @@ Pay per result: **$2.00 per 1,000 filings**, with no subscription. The [Store pa
 ## Related Clearfeed Labs Actors
 - [Company Contact Scraper: Domain to Email, Phone & Socials](https://apify.com/clearfeedlabs/company-contact-enrichment): emails, phones and socials for a list of domains
 - [ATS Jobs Scraper API: Greenhouse, Lever, Ashby & Recruitee](https://apify.com/clearfeedlabs/ats-jobs-feed): live job postings from company ATS boards
-- [SEC Form 4 Insider Trading Tracker & Scraper API](https://apify.com/clearfeedlabs/form4-insider-trades): insider buys and sells from SEC Form 4
+- [SEC Form 4 Insider Trading Scraper & Tracker API](https://apify.com/clearfeedlabs/form4-insider-trades): insider buys and sells from SEC Form 4
 - [All Clearfeed Labs Actors](https://apify.com/clearfeedlabs)
 
 ## FAQ
